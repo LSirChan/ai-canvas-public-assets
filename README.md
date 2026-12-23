@@ -6,8 +6,7 @@ Public reference assets for AI Canvas.
 
 ![Current photo](photo-02.png)
 
-- CDN (version pinned): `https://cdn.jsdelivr.net/gh/LSirChan/ai-canvas-public-assets@7441d2a0d4512b8fdd1034b6558ff3a5c1f6bd86/photo-02.png`
-- Raw: `https://raw.githubusercontent.com/LSirChan/ai-canvas-public-assets/main/photo-02.png`
+Direct link: <https://lsirchan.github.io/ai-canvas-public-assets/photo-02.png>
 
 ## Previous screenshot
 
